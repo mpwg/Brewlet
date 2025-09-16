@@ -3,28 +3,44 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 53;
+	objectVersion = 54;
 	objects = {
 
 /* Begin PBXBuildFile section */
+		40BEE9552E79E5A200D88845 /* exportOptions.plist in Resources */ = {isa = PBXBuildFile; fileRef = 40BEE94E2E79E5A200D88845 /* exportOptions.plist */; };
+		40BEE9562E79E5A200D88845 /* PackageListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40BEE9522E79E5A200D88845 /* PackageListView.swift */; };
+		40BEE9572E79E5A200D88845 /* BrewletApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40BEE94B2E79E5A200D88845 /* BrewletApp.swift */; };
+		40BEE9582E79E5A200D88845 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40BEE94A2E79E5A200D88845 /* AppState.swift */; };
+		40BEE9592E79E5A200D88845 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40BEE94D2E79E5A200D88845 /* ContentView.swift */; };
+		40BEE95A2E79E5A200D88845 /* BrewService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40BEE94C2E79E5A200D88845 /* BrewService.swift */; };
+		40BEE95B2E79E5A200D88845 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40BEE9542E79E5A200D88845 /* SettingsView.swift */; };
+		40BEE95D2E79E5A200D88845 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40BEE94F2E79E5A200D88845 /* MenuBarView.swift */; };
+		40BEE95E2E79E5A200D88845 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40BEE9502E79E5A200D88845 /* NotificationService.swift */; };
+		40BEE95F2E79E5A200D88845 /* ServicesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40BEE9532E79E5A200D88845 /* ServicesView.swift */; };
 		BB95C6F024030F1B00995E0A /* PreferencesController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB95C6EE24030F1B00995E0A /* PreferencesController.swift */; };
-		BB95C6F124030F1B00995E0A /* PreferencesController.xib in Resources */ = {isa = PBXBuildFile; fileRef = BB95C6EF24030F1B00995E0A /* PreferencesController.xib */; };
 		BBC6CAB123EF476B00189F94 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBC6CAB023EF476B00189F94 /* AppDelegate.swift */; };
 		BBC6CAB323EF476C00189F94 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BBC6CAB223EF476C00189F94 /* Assets.xcassets */; };
-		BBC6CAB623EF476C00189F94 /* MainMenu.xib in Resources */ = {isa = PBXBuildFile; fileRef = BBC6CAB423EF476C00189F94 /* MainMenu.xib */; };
-		BBED83622400E6B500B4ADA8 /* Package.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBED83612400E6B500B4ADA8 /* Package.swift */; };
+		BBED83622400E6B500B4ADA8 /* BrewPackage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBED83612400E6B500B4ADA8 /* BrewPackage.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		40BEE94A2E79E5A200D88845 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		40BEE94B2E79E5A200D88845 /* BrewletApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrewletApp.swift; sourceTree = "<group>"; };
+		40BEE94C2E79E5A200D88845 /* BrewService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrewService.swift; sourceTree = "<group>"; };
+		40BEE94D2E79E5A200D88845 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		40BEE94E2E79E5A200D88845 /* exportOptions.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = exportOptions.plist; sourceTree = "<group>"; };
+		40BEE94F2E79E5A200D88845 /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		40BEE9502E79E5A200D88845 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		40BEE9522E79E5A200D88845 /* PackageListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackageListView.swift; sourceTree = "<group>"; };
+		40BEE9532E79E5A200D88845 /* ServicesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServicesView.swift; sourceTree = "<group>"; };
+		40BEE9542E79E5A200D88845 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		BB95C6EE24030F1B00995E0A /* PreferencesController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferencesController.swift; sourceTree = "<group>"; };
-		BB95C6EF24030F1B00995E0A /* PreferencesController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = PreferencesController.xib; sourceTree = "<group>"; };
 		BBC6CAAD23EF476B00189F94 /* Brewlet.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Brewlet.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		BBC6CAB023EF476B00189F94 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		BBC6CAB223EF476C00189F94 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		BBC6CAB523EF476C00189F94 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/MainMenu.xib; sourceTree = "<group>"; };
 		BBC6CAB723EF476C00189F94 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		BBC6CAB823EF476C00189F94 /* BrewLet.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BrewLet.entitlements; sourceTree = "<group>"; };
-		BBED83612400E6B500B4ADA8 /* Package.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Package.swift; sourceTree = "<group>"; };
+		BBED83612400E6B500B4ADA8 /* BrewPackage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrewPackage.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -57,12 +73,20 @@
 		BBC6CAAF23EF476B00189F94 /* Brewlet */ = {
 			isa = PBXGroup;
 			children = (
+				40BEE94A2E79E5A200D88845 /* AppState.swift */,
+				40BEE94B2E79E5A200D88845 /* BrewletApp.swift */,
+				40BEE94C2E79E5A200D88845 /* BrewService.swift */,
+				40BEE94D2E79E5A200D88845 /* ContentView.swift */,
+				40BEE94E2E79E5A200D88845 /* exportOptions.plist */,
+				40BEE94F2E79E5A200D88845 /* MenuBarView.swift */,
+				40BEE9502E79E5A200D88845 /* NotificationService.swift */,
+				40BEE9522E79E5A200D88845 /* PackageListView.swift */,
+				40BEE9532E79E5A200D88845 /* ServicesView.swift */,
+				40BEE9542E79E5A200D88845 /* SettingsView.swift */,
 				BBC6CAB023EF476B00189F94 /* AppDelegate.swift */,
-				BBED83612400E6B500B4ADA8 /* Package.swift */,
+				BBED83612400E6B500B4ADA8 /* BrewPackage.swift */,
 				BBC6CAB223EF476C00189F94 /* Assets.xcassets */,
-				BBC6CAB423EF476C00189F94 /* MainMenu.xib */,
 				BB95C6EE24030F1B00995E0A /* PreferencesController.swift */,
-				BB95C6EF24030F1B00995E0A /* PreferencesController.xib */,
 				BBC6CAB723EF476C00189F94 /* Info.plist */,
 				BBC6CAB823EF476C00189F94 /* BrewLet.entitlements */,
 			);
@@ -97,7 +121,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
 				LastSwiftUpdateCheck = 1130;
-				LastUpgradeCheck = 1430;
+				LastUpgradeCheck = 2600;
 				ORGANIZATIONNAME = zzada;
 				TargetAttributes = {
 					BBC6CAAC23EF476B00189F94 = {
@@ -128,9 +152,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				BB95C6F124030F1B00995E0A /* PreferencesController.xib in Resources */,
 				BBC6CAB323EF476C00189F94 /* Assets.xcassets in Resources */,
-				BBC6CAB623EF476C00189F94 /* MainMenu.xib in Resources */,
+				40BEE9552E79E5A200D88845 /* exportOptions.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -141,24 +164,22 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				40BEE9562E79E5A200D88845 /* PackageListView.swift in Sources */,
+				40BEE9572E79E5A200D88845 /* BrewletApp.swift in Sources */,
+				40BEE9582E79E5A200D88845 /* AppState.swift in Sources */,
+				40BEE9592E79E5A200D88845 /* ContentView.swift in Sources */,
+				40BEE95A2E79E5A200D88845 /* BrewService.swift in Sources */,
+				40BEE95B2E79E5A200D88845 /* SettingsView.swift in Sources */,
+				40BEE95D2E79E5A200D88845 /* MenuBarView.swift in Sources */,
+				40BEE95E2E79E5A200D88845 /* NotificationService.swift in Sources */,
+				40BEE95F2E79E5A200D88845 /* ServicesView.swift in Sources */,
 				BB95C6F024030F1B00995E0A /* PreferencesController.swift in Sources */,
-				BBED83622400E6B500B4ADA8 /* Package.swift in Sources */,
+				BBED83622400E6B500B4ADA8 /* BrewPackage.swift in Sources */,
 				BBC6CAB123EF476B00189F94 /* AppDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
-
-/* Begin PBXVariantGroup section */
-		BBC6CAB423EF476C00189F94 /* MainMenu.xib */ = {
-			isa = PBXVariantGroup;
-			children = (
-				BBC6CAB523EF476C00189F94 /* Base */,
-			);
-			name = MainMenu.xib;
-			sourceTree = "<group>";
-		};
-/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		BBC6CAB923EF476C00189F94 /* Debug */ = {
@@ -197,8 +218,10 @@
 				COPY_PHASE_STRIP = NO;
 				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = PZV43D6HWT;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -218,6 +241,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -259,8 +283,10 @@
 				COPY_PHASE_STRIP = NO;
 				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = PZV43D6HWT;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -273,6 +299,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 			};
@@ -286,12 +313,14 @@
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_FILE_ACCESS_DOWNLOADS_FOLDER = readwrite;
 				INFOPLIST_FILE = Brewlet/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
 				MARKETING_VERSION = 1.7.4;
 				PRODUCT_BUNDLE_IDENTIFIER = zzada.Brewlet;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -307,12 +336,14 @@
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_FILE_ACCESS_DOWNLOADS_FOLDER = readwrite;
 				INFOPLIST_FILE = Brewlet/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
 				MARKETING_VERSION = 1.7.4;
 				PRODUCT_BUNDLE_IDENTIFIER = zzada.Brewlet;
 				PRODUCT_NAME = "$(TARGET_NAME)";
