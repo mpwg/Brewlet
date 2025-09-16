@@ -3,27 +3,27 @@
 <plist version="1.0">
 	<dict>
 		<key>CFBundleDevelopmentRegion</key>
-		<string>$(DEVELOPMENT_LANGUAGE)</string>
+		<string>en</string>
 		<key>CFBundleExecutable</key>
-		<string>$(EXECUTABLE_NAME)</string>
+		<string>Brewlet</string>
 		<key>CFBundleIconFile</key>
 		<string></string>
 		<key>CFBundleIdentifier</key>
-		<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+		<string>zzada.Brewlet</string>
 		<key>CFBundleInfoDictionaryVersion</key>
 		<string>6.0</string>
 		<key>CFBundleName</key>
-		<string>$(PRODUCT_NAME)</string>
+		<string>Brewlet</string>
 		<key>CFBundlePackageType</key>
-		<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+		<string>APPL</string>
 		<key>CFBundleShortVersionString</key>
-		<string>$(MARKETING_VERSION)</string>
+		<string>1.0.0</string>
 		<key>CFBundleVersion</key>
-		<string>$(MARKETING_VERSION).0</string>
+		<string>1.0.0</string>
 		<key>LSApplicationCategoryType</key>
 		<string>public.app-category.productivity</string>
 		<key>LSMinimumSystemVersion</key>
-		<string>13.0</string>
+		<string>10.15</string>
 		<key>LSUIElement</key>
 		<true/>
 		<key>NSHumanReadableCopyright</key>

@@ -1,0 +1,40 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Brewlet}",
+            "name": "Debug Brewlet",
+            "program": "${workspaceFolder:Brewlet}/.build/debug/Brewlet",
+            "preLaunchTask": "swift: Build Debug Brewlet"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Brewlet}",
+            "name": "Release Brewlet",
+            "program": "${workspaceFolder:Brewlet}/.build/release/Brewlet",
+            "preLaunchTask": "swift: Build Release Brewlet"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Brewlet}/Brewlet",
+            "name": "Debug Brewlet (Brewlet)",
+            "program": "${workspaceFolder:Brewlet}/Brewlet/.build/debug/Brewlet",
+            "preLaunchTask": "swift: Build Debug Brewlet (Brewlet)"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:Brewlet}/Brewlet",
+            "name": "Release Brewlet (Brewlet)",
+            "program": "${workspaceFolder:Brewlet}/Brewlet/.build/release/Brewlet",
+            "preLaunchTask": "swift: Build Release Brewlet (Brewlet)"
+        }
+    ]
+}

@@ -4,43 +4,99 @@ on:
   push:
     # Sequence of patterns matched against refs/tags
     tags:
-      - 'v*' # Push events to matching v*, i.e. v1.0, v20.15.10
+      - "v*" # Push events to matching v*, i.e. v1.0, v20.15.10
+
+permissions:
+  contents: write # Required for creating releases and uploading assets
 
 jobs:
   build:
-
     runs-on: macOS-latest
 
     steps:
-    - uses: actions/checkout@v1
+      - name: Checkout code
+        uses: actions/checkout@v4
 
-    - name: Build App
-      run: |
-        xcodebuild build -project 'Brewlet.xcodeproj' -scheme 'Brewlet' -destination 'generic/platform=macOS' -configuration Release CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO
-        xcodebuild -scheme 'Brewlet' -configuration Release archive -archivePath Bl.xcarchive
-        xcodebuild -exportArchive -exportPath . -archivePath Bl.xcarchive/ -exportOptionsPlist Brewlet/exportOptions.plist
+      - name: Setup Swift
+        uses: swift-actions/setup-swift@v1
+        with:
+          swift-version: "5.9"
 
-    - name: Compress App
-      run: zip -r Brewlet.zip Brewlet.app
+      - name: Cache Swift packages
+        uses: actions/cache@v3
+        with:
+          path: |
+            .build
+            ~/.cache/org.swift.swiftpm
+          key: ${{ runner.os }}-spm-${{ hashFiles('**/Package.resolved') }}
+          restore-keys: |
+            ${{ runner.os }}-spm-
 
-    - name: Create Release
-      id: create_release
-      uses: actions/create-release@v1.0.0
-      env:
-        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      with:
-        tag_name: ${{ github.ref }}
-        release_name: Release ${{ github.ref }}
-        draft: true
-        prerelease: true
+      - name: Build App with SPM
+        run: |
+          swift build --configuration release
 
-    - name: Upload Release Asset
-      id: upload-release-asset
-      uses: actions/upload-release-asset@v1.0.1
-      env:
-        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      with:
-        upload_url: ${{ steps.create_release.outputs.upload_url }}
-        asset_path: ./Brewlet.zip
-        asset_name: Brewlet.zip
-        asset_content_type: application/zip
+      - name: Create App Bundle
+        run: |
+          # Create app bundle structure
+          BUNDLE_DIR="Brewlet.app"
+          CONTENTS_DIR="$BUNDLE_DIR/Contents"
+          MACOS_DIR="$CONTENTS_DIR/MacOS"
+          RESOURCES_DIR="$CONTENTS_DIR/Resources"
+
+          mkdir -p "$MACOS_DIR"
+          mkdir -p "$RESOURCES_DIR"
+
+          # Copy executable
+          cp .build/release/Brewlet "$MACOS_DIR/"
+
+          # Copy Info.plist
+          cp Info.plist "$CONTENTS_DIR/"
+
+          # Copy entitlements (for reference)
+          cp BrewLet.entitlements "$RESOURCES_DIR/"
+
+          # Copy resources
+          if [[ -d "Sources/Brewlet/Resources/Assets.xcassets" ]]; then
+            cp -r Sources/Brewlet/Resources/Assets.xcassets "$RESOURCES_DIR/"
+          fi
+
+          echo "✅ App bundle created: $BUNDLE_DIR"
+
+      - name: Compress App
+        run: zip -r Brewlet.zip Brewlet.app
+
+      - name: Create Release
+        id: create_release
+        uses: actions/create-release@v1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          tag_name: ${{ github.ref }}
+          release_name: Release ${{ github.ref }}
+          draft: true
+          prerelease: false
+          body: |
+            ## What's Changed
+
+            Built with Swift Package Manager
+            - Minimum macOS version: 14.0
+            - Built from commit: ${{ github.sha }}
+
+            ## Installation
+
+            1. Download `Brewlet.zip`
+            2. Extract the archive
+            3. Move `Brewlet.app` to your Applications folder
+            4. Run the app
+
+      - name: Upload Release Asset
+        id: upload-release-asset
+        uses: actions/upload-release-asset@v1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          upload_url: ${{ steps.create_release.outputs.upload_url }}
+          asset_path: ./Brewlet.zip
+          asset_name: Brewlet.zip
+          asset_content_type: application/zip
