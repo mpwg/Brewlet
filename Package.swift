@@ -1,4 +1,4 @@
-// swift-tools-version:5.4
+// swift-tools-version:5.9
 // The swift-tools-version declares the minimum version of Swift required to build this package.
 
 import PackageDescription
@@ -6,7 +6,7 @@ import PackageDescription
 let package = Package(
     name: "Brewlet",
     platforms: [
-        .macOS("14.0")  // Minimum macOS version for all modern SwiftUI features used
+        .macOS(.v14)  // Minimum macOS version for all modern SwiftUI features used,
     ],
     products: [
         .executable(
@@ -21,8 +21,11 @@ let package = Package(
         .executableTarget(
             name: "Brewlet",
             dependencies: [],
+            exclude: [
+                "Resources/Info.plist"
+            ],
             resources: [
-                .process("Resources")
+                .process("Resources/Assets.xcassets")
             ]
         )
     ]
